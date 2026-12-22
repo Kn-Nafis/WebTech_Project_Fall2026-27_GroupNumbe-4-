@@ -60,12 +60,7 @@ if (($_SERVER["REQUEST_METHOD"] ?? "") == "POST") {
         if ($student) {
             session_regenerate_id(true);
             if ($Remember) {
-                setcookie("remember_student", $Email, [
-                    "expires"  => time() + 3600,
-                    "path"     => "/",
-                    "httponly" => true,
-                    "samesite" => "Lax",
-                ]);
+            setcookie("remember_student", $Email, time() + 3600, "/");
             } else {
                 setcookie("remember_student", "", time() - 3600, "/");
             }
