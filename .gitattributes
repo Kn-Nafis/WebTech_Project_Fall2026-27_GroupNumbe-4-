@@ -2,3 +2,5 @@
 *.hack linguist-detectable=false
 *.hh linguist-detectable=false
 *.hhi linguist-detectable=false
+*.php linguist-language=PHP
+FINAL/03-Super-Admin-MVC/View/Pages/Register2.php linguist-language=HTML
